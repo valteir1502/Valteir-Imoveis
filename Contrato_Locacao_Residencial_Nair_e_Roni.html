@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contrato de Locação Residencial — Nair Cardoso & Roni Cleber — Valteir Imóveis</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E5C973;
+  --bronze: #7A5C2E;
+  --offblack: #1A1A1A;
+  --muted: #666666;
+  --border: #DCDCDC;
+  --bg: #F5F5F3;
+  --white: #FFFFFF;
+  --gold-tint: rgba(201, 168, 76, 0.08);
+  --font-d: 'Playfair Display', Georgia, serif;
+  --font-b: 'Lato', Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; }
+body {
+  background: var(--bg);
+  font-family: var(--font-b);
+  color: var(--offblack);
+  line-height: 1.65;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.toolbar {
+  width: 100%;
+  max-width: 860px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  background: var(--offblack);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 6px;
+  border-left: 4px solid var(--gold);
+}
+.toolbar-title {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: #E0E0E0;
+}
+.toolbar-btn {
+  background: var(--gold);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  font-family: var(--font-b);
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.toolbar-btn:hover { background: var(--bronze); }
+
+.page {
+  width: 100%;
+  max-width: 860px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 8px 36px rgba(0, 0, 0, 0.08);
+}
+.page::before {
+  content: '';
+  display: block;
+  height: 6px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--bronze));
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 56px 26px;
+  border-bottom: 2px solid var(--gold);
+  background: #FCFCFA;
+}
+.logo img {
+  max-width: 185px;
+  height: auto;
+  display: block;
+}
+.company-info {
+  text-align: right;
+}
+.company-name {
+  font-family: var(--font-d);
+  font-weight: 700;
+  color: var(--bronze);
+  font-size: 1.05rem;
+  display: block;
+  margin-bottom: 4px;
+}
+.company-detail {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.company-detail strong { color: var(--offblack); }
+
+.contract-body {
+  padding: 44px 56px 52px;
+}
+.contract-title {
+  text-align: center;
+  font-family: var(--font-d);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--offblack);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 14px;
+  line-height: 1.35;
+}
+.contract-value-badge {
+  text-align: center;
+  background: var(--gold-tint);
+  border: 1px solid var(--gold);
+  color: var(--bronze);
+  font-weight: 700;
+  font-size: 0.90rem;
+  padding: 10px 18px;
+  border-radius: 4px;
+  margin: 0 auto 28px;
+  letter-spacing: 0.03em;
+}
+.preamble, .paragraph {
+  text-align: justify;
+  font-size: 0.96rem;
+  line-height: 1.75;
+  margin-bottom: 16px;
+  color: var(--offblack);
+}
+.party-box {
+  background: #FAF9F5;
+  border: 1px solid #E6DFC8;
+  border-left: 4px solid var(--gold);
+  padding: 18px 22px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+.party-label {
+  font-family: var(--font-d);
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+.party-text {
+  text-align: justify;
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+.clause-title {
+  font-family: var(--font-d);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #EAE6DA;
+}
+.object-highlight {
+  background: #F9F9F8;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--bronze);
+  padding: 16px 20px;
+  margin: 14px 0 18px;
+  text-align: justify;
+  font-size: 0.94rem;
+  line-height: 1.72;
+}
+.payment-list {
+  margin: 12px 0 18px 20px;
+}
+.payment-list li {
+  text-align: justify;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-bottom: 10px;
+}
+.city-date-closing {
+  text-align: right;
+  font-weight: 700;
+  font-size: 0.98rem;
+  margin: 32px 0 36px;
+  color: var(--offblack);
+}
+.signatures-section {
+  margin-top: 20px;
+  page-break-inside: avoid;
+}
+.sig-group-title {
+  font-family: var(--font-d);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 26px 0 18px;
+  text-align: center;
+}
+.sig-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 16px;
+}
+.sig-grid-single {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+.sig-box {
+  text-align: center;
+  padding-top: 28px;
+}
+.sig-line {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto 8px;
+  border-bottom: 1px solid var(--offblack);
+}
+.sig-name {
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  color: var(--offblack);
+}
+.sig-doc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.sig-role {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bronze);
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 56px;
+  border-top: 1px solid var(--border);
+  background: #F4F2EC;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+.footer strong { color: var(--bronze); }
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm 14mm 14mm;
+  }
+  body {
+    background: var(--white);
+    padding: 0;
+  }
+  .toolbar { display: none !important; }
+  .page {
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+    max-width: 100%;
+  }
+  .header { padding: 12px 0 16px; }
+  .contract-body { padding: 22px 0 24px; }
+  .footer { padding: 14px 0; }
+  .page::before, .contract-value-badge, .party-box, .object-highlight, .footer {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="toolbar-title">📄 <strong>Valteir Imóveis</strong> — Contrato de Locação Residencial Timbrado</div>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button>
+</div>
+
+<div class="page">
+  <div class="header">
+    <div class="logo">
+      <img src="file:///c:/Users/User/Desktop/Negocios%20Imobili%C3%A1rios/Valteir%20PROJETOS/Desing%20System/Logotipo%20Valteir%20Oliveira%202.jpg" alt="Valteir Imóveis">
+    </div>
+    <div class="company-info">
+      <span class="company-name">Valteir Imóveis — Assessoria Imobiliária</span>
+      <div class="company-detail">
+        <strong>Valteir de Oliveira · CRECI/SP 214072-F</strong><br>
+        CNPJ: 50.185.716/0001-89 · Banco C6 S.A. (PIX CNPJ)<br>
+        Av. Dr. Alberto Andaló, 3942 – Vila Redentora – São José do Rio Preto/SP<br>
+        Tel/WhatsApp: (17) 99172-6078 · www.valteir.com.br
+      </div>
+    </div>
+  </div>
+
+  <div class="contract-body">
+    <h1 class="contract-title">Instrumento Particular de Contrato de Locação Residencial</h1>
+    <div class="contract-value-badge">
+      ENTRADA: 08/11/2026 · PRAZO: 36 MESES (MÍNIMO DE 12 MESES) · ALUGUEL: R$ 980,00 (IPTU INCLUSO)
+    </div>
+
+    <p class="preamble">
+      Pelo presente Instrumento Particular de Contrato de Locação Residencial, regido pelas disposições da <strong>Lei Federal nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato)</strong> e supletivamente pelo Código Civil Brasileiro, comparecem as partes entre si justas e contratadas, a saber:
+    </p>
+
+    <div class="party-box">
+      <div class="party-label">A – Locadora (Proprietária):</div>
+      <div class="party-text">
+        <strong>NAIR CARDOSO DA SILVA</strong>, brasileira, inscrita no CPF/MF sob o nº <strong>041.542.378-37</strong>, residente e domiciliada na <strong>Rua Rodolfo Brandolezzi, nº 1574, Bairro Parque Jaguaré, CEP 15051-300, na cidade de São José do Rio Preto - SP</strong>.
+      </div>
+    </div>
+
+    <div class="party-box">
+      <div class="party-label">B – Locatário (Inquilino):</div>
+      <div class="party-text">
+        <strong>RONI CLEBER DE SOUZA SILVA</strong>, brasileiro, inscrito no CPF/MF sob o nº <strong>326.241.698-30</strong>, com endereço anterior na <strong>Rua Maria de Freitas, nº 171 (antiga Rua 4, Quadra F, Lote 25), Bairro Residencial Colorado, CEP 15047-294, na cidade de São José do Rio Preto - SP</strong>, doravante domiciliado no próprio imóvel objeto desta locação.
+      </div>
+    </div>
+
+    <p class="paragraph">
+      As partes acima qualificadas celebram o presente <strong>CONTRATO DE LOCAÇÃO RESIDENCIAL</strong>, mediante as cláusulas, termos e condições específicas a seguir pactuadas, que mutuamente aceitam e se obrigam a cumprir fielmente:
+    </p>
+
+    <h2 class="clause-title">Cláusula Primeira – Do Objeto da Locação</h2>
+    <p class="paragraph">
+      O presente contrato tem como objeto a locação exclusivamente para fins residenciais do imóvel situado na <strong>Rua Dom José Joaquim Gonçalves, nº 175 – Casa 02, Bairro Solo Sagrado, na cidade de São José do Rio Preto - SP</strong>, consistente em:
+    </p>
+    <div class="object-highlight">
+      <strong>UMA CASA RESIDENCIAL (CASA 02)</strong> integrante de complexo residencial, composta por <strong>01 (um) dormitório, sala, cozinha, banheiro e 01 (uma) área de serviço</strong>, além de <strong>garagem descoberta destinada exclusivamente para estacionamento de motocicleta</strong>.
+    </div>
+    <p class="paragraph">
+      <strong>Parágrafo Único:</strong> O imóvel destina-se única e exclusivamente para fins residenciais do <strong>LOCATÁRIO</strong>, sendo expressamente proibida a mudança de destinação, a sublocação, o empréstimo ou a cessão total ou parcial do imóvel a terceiros sem o prévio e expresso consentimento por escrito da <strong>LOCADORA</strong>.
+    </p>
+
+    <h2 class="clause-title">Cláusula Segunda – Do Prazo de Vigência e do Prazo Mínimo de 12 Meses</h2>
+    <p class="paragraph">
+      O prazo da presente locação é de <strong>36 (trinta e seis) meses</strong>, com entrada do <strong>LOCATÁRIO</strong> no imóvel no dia <strong>08 de novembro de 2026 (08/11/2026)</strong> e término previsto para o dia <strong>08 de novembro de 2029 (08/11/2029)</strong>, independentemente de qualquer notificação, aviso ou interpelação judicial ou extrajudicial.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Primeiro (Prazo Mínimo de 12 Meses para Multa):</strong> As partes convencionam expressamente o <strong>prazo mínimo de permanência de 12 (doze) meses</strong> (de 08/11/2026 a 08/11/2027). Caso o <strong>LOCATÁRIO</strong> venha a rescindir o contrato ou desocupar o imóvel antes de completados os primeiros <strong>12 (doze) meses</strong> de vigência, ficará obrigado ao pagamento da multa contratual prevista na Cláusula Décima, calculada proporcionalmente ao tempo restante, nos termos do art. 4º da Lei nº 8.245/91.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Segundo (Isenção de Multa após 12 Meses):</strong> Após o cumprimento integral dos primeiros <strong>12 (doze) meses</strong> de locação, o <strong>LOCATÁRIO</strong> ficará isento da multa rescisória caso deseje desocupar o imóvel, desde que avise a <strong>LOCADORA</strong> por escrito com antecedência mínima de <strong>30 (trinta) dias</strong>.
+    </p>
+
+    <h2 class="clause-title">Cláusula Terceira – Do Aluguel, Primeiro Aluguel Proporcional, IPTU Incluso e Pagamento em Espécie</h2>
+    <p class="paragraph">
+      O valor mensal do aluguel ajustado entre as partes é de <strong>R$ 980,00 (novecentos e oitenta reais)</strong>, <strong>já estando incluso neste valor o Imposto Predial e Territorial Urbano (IPTU)</strong> do imóvel.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Primeiro (Pagamento em Espécie até o dia 16):</strong> O <strong>LOCATÁRIO</strong> declara estar plenamente ciente e de acordo que o valor mensal ajustado de <strong>R$ 980,00 (novecentos e oitenta reais)</strong>, já com o IPTU incluso, deverá ser pago e repassado rigorosamente <strong>EM ESPÉCIE (dinheiro vivo em moeda corrente nacional)</strong> até o <strong>dia 16 (dezesseis) de cada mês</strong>, diretamente à <strong>LOCADORA</strong> ou a quem esta indicar, mediante recibo.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Segundo (Cobrança do Primeiro Aluguel Proporcional aos Dias — Entrada em 08/11/2026):</strong> Considerando que o <strong>LOCATÁRIO</strong> entrará no imóvel no dia <strong>08 de novembro de 2026 (08/11/2026)</strong>, o primeiro aluguel será cobrado de forma <strong>proporcional aos dias utilizados</strong> (com base no valor diário de <strong>R$ 32,67 por dia</strong>, equivalente a R$ 980,00 ÷ 30 dias), correspondendo a <strong>R$ 751,33 (setecentos e cinquenta e um reais e trinta e três centavos)</strong> referente aos <strong>23 (vinte e três) dias</strong> compreendidos entre <strong>08/11/2026 e 30/11/2026</strong> <em>(ou, caso o acerto proporcional seja realizado já no dia 16/11/2026 referente aos 08 dias de 08/11/2026 a 15/11/2026, o valor proporcional de <strong>R$ 261,33</strong>, seguindo-se os demais meses no valor integral de R$ 980,00 todo dia 16)</em>.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Terceiro (Reajuste Anual):</strong> O valor do aluguel será reajustado anualmente, a cada período de 12 (doze) meses, pela variação positiva acumulada do índice <strong>IPCA/IBGE</strong> (ou <strong>IGP-M/FGV</strong>). O atraso no pagamento após o dia 16 sujeitará o <strong>LOCATÁRIO</strong> à multa moratória de 10% (dez por cento), juros de mora de 1% ao mês e atualização monetária.
+    </p>
+
+    <h2 class="clause-title">Cláusula Quarta – Do Rateio da Conta de Água (Relógio Único) e Transferência da CPFL em 10 Dias</h2>
+    <p class="paragraph">
+      O <strong>LOCATÁRIO</strong> declara expressamente estar <strong>plenamente ciente e de acordo</strong> que o imóvel locado pertence a um complexo de casas que possui <strong>apenas 01 (um) relógio medidor (hidrômetro) de água</strong>, razão pela qual <strong>a despesa mensal de água e esgoto (SEMAE) é rateada (dividida) entre todos os moradores do complexo de casas</strong>.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Primeiro:</strong> Cabe ao <strong>LOCATÁRIO</strong> pagar pontualmente a sua cota-parte mensal referente ao rateio de água, bem como arcar integralmente com as faturas de consumo de energia elétrica (CPFL) de sua unidade durante todo o período da locação.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Segundo (Transferência de Titularidade da CPFL em até 10 Dias):</strong> Fica o <strong>LOCATÁRIO</strong> expressamente obrigado a transferir a titularidade da conta de energia elétrica (<strong>CPFL Paulista</strong>) para o seu próprio nome e CPF no <strong>prazo máximo e improrrogável de até 10 (dez) dias</strong> a contar do início da locação, apresentando o comprovante à <strong>LOCADORA</strong>, sob pena de infração contratual.
+    </p>
+
+    <h2 class="clause-title">Cláusula Quinta – Do Estado das Lâmpadas e Conservação do Imóvel</h2>
+    <p class="paragraph">
+      O <strong>LOCATÁRIO</strong> declara receber o imóvel em perfeito estado de conservação, limpeza, pintura e funcionamento de suas instalações elétricas, hidráulicas e sanitárias.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Único (Estado e Restituição das Lâmpadas):</strong> Fica expressamente registrado neste contrato que o <strong>LOCATÁRIO</strong> recebe o imóvel com <strong>todas as lâmpadas instaladas e em perfeito estado de funcionamento</strong>, assumindo a obrigação de restituir o imóvel, ao término da locação, <strong>exatamente conforme pegou</strong>, ou seja, com todas as lâmpadas instaladas e funcionando perfeitamente, bem como o imóvel conservado e pintado nas mesmas condições iniciais.
+    </p>
+
+    <h2 class="clause-title">Cláusula Sexta – Da Permissão Restrita a Animais de Pequeno Porte</h2>
+    <p class="paragraph">
+      Devido ao <strong>espaço pequeno no quintal</strong> e às características do complexo residencial, fica expressamente estabelecido que <strong>será permitido no imóvel APENAS animais domésticos de pequeno porte</strong>, sendo proibida a permanência de animais de médio ou grande porte. O <strong>LOCATÁRIO</strong> compromete-se a manter a rigorosa higiene do local e a evitar barulhos ou incômodos aos demais moradores.
+    </p>
+
+    <h2 class="clause-title">Cláusula Sétima – Da Ciência Expressa sobre o Bar Vizinho e Som Alto</h2>
+    <p class="paragraph">
+      O <strong>LOCATÁRIO</strong> declara expressamente neste ato que visitou o local previamente e <strong>está plenamente ciente de que ao lado do imóvel locado funciona um BAR e que no local há ocorrência de som alto e barulho</strong>. Estando totalmente ciente dessa condição preexistente, o <strong>LOCATÁRIO</strong> aceita o imóvel no local e estado em que se encontra, não podendo alegar desconhecimento ou utilizar tal fato como motivo para pleitear abatimento de aluguel, indenização ou isenção da multa por desocupação antes do prazo mínimo de 12 (doze) meses.
+    </p>
+
+    <h2 class="clause-title">Cláusula Oitava – Da Garantia Locatícia (Depósito Caução em 2 Parcelas)</h2>
+    <p class="paragraph">
+      Como garantia locatícia das obrigações assumidas neste contrato (art. 37, I, da Lei nº 8.245/91), será realizado pelo <strong>LOCATÁRIO</strong> um <strong>DEPÓSITO DE CAUÇÃO</strong>, cujo pagamento fica ajustado da seguinte forma:
+    </p>
+    <ol class="payment-list">
+      <li><strong>1ª PARCELA (50% DA CAUÇÃO):</strong> Pagamento de <strong>50% (cinquenta por cento)</strong> do valor do depósito caução em <strong>Dezembro de 2026</strong>;</li>
+      <li><strong>2ª PARCELA (50% DA CAUÇÃO):</strong> Pagamento dos <strong>50% (cinquenta por cento)</strong> restantes do depósito caução em <strong>Janeiro de 2027</strong>.</li>
+    </ol>
+    <p class="paragraph">
+      <strong>Parágrafo Único:</strong> Ao final da locação, entregues as chaves com o imóvel (e todas as suas lâmpadas, pintura e instalações) nas mesmas condições em que foi recebido e quitados todos os aluguéis e contas de consumo/rateio de água, o valor da caução será devolvido ao <strong>LOCATÁRIO</strong>, autorizando-se desde já a compensação de eventuais débitos ou reparos pendentes.
+    </p>
+
+    <h2 class="clause-title">Cláusula Nona – Das Benfeitorias e Regras de Convivência</h2>
+    <p class="paragraph">
+      O <strong>LOCATÁRIO</strong> não poderá fazer modificações ou obras estruturais no imóvel sem prévia anuência escrita da <strong>LOCADORA</strong>. Obriga-se ainda a respeitar as normas de boa vizinhança e sossego dos demais moradores do complexo, utilizando a garagem descoberta exclusivamente para sua motocicleta.
+    </p>
+
+    <h2 class="clause-title">Cláusula Décima – Da Multa Contratual</h2>
+    <p class="paragraph">
+      Fica estipulada a multa equivalente a <strong>03 (três) aluguéis vigentes</strong> para a parte que infringir qualquer cláusula deste contrato ou em caso de desocupação pelo <strong>LOCATÁRIO</strong> antes de cumprido o prazo mínimo de <strong>12 (doze) meses</strong> estipulado na Cláusula Segunda, calculada proporcionalmente na forma da lei, sem prejuízo das despesas judiciais e honorários advocatícios de 20% (vinte por cento).
+    </p>
+
+    <h2 class="clause-title">Cláusula Décima Primeira – Do Foro</h2>
+    <p class="paragraph">
+      Para dirimir quaisquer questões oriundas deste contrato, as partes elegem o Foro da Comarca de <strong>São José do Rio Preto - SP</strong>, renunciando a qualquer outro por mais privilegiado que seja. E, por estarem assim justos e contratados, assinam o presente instrumento em 02 (duas) vias de igual teor e forma, na presença de 02 (duas) testemunhas.
+    </p>
+
+    <div class="city-date-closing">
+      São José do Rio Preto - SP, 09 de Novembro de 2026.
+    </div>
+
+    <div class="signatures-section">
+      <div class="sig-group-title">Partes Contratantes</div>
+      <div class="sig-grid">
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">Nair Cardoso da Silva</div>
+          <div class="sig-doc">CPF: 041.542.378-37</div>
+          <div class="sig-role">Locadora (Proprietária)</div>
+        </div>
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">Roni Cleber de Souza Silva</div>
+          <div class="sig-doc">CPF: 326.241.698-30</div>
+          <div class="sig-role">Locatário (Inquilino)</div>
+        </div>
+      </div>
+
+      <div class="sig-group-title">Intermediação Imobiliária</div>
+      <div class="sig-grid-single">
+        <div class="sig-box" style="width: 340px;">
+          <div class="sig-line"></div>
+          <div class="sig-name">Valteir de Oliveira</div>
+          <div class="sig-doc">Valteir Imóveis · CNPJ: 50.185.716/0001-89</div>
+          <div class="sig-role">Corretor de Imóveis · CRECI/SP 214072-F</div>
+        </div>
+      </div>
+
+      <div class="sig-group-title">Testemunhas Instrumentárias</div>
+      <div class="sig-grid">
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">1ª Testemunha</div>
+          <div class="sig-doc">Nome: ____________________________________</div>
+          <div class="sig-doc">CPF: _____________________________________</div>
+        </div>
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">2ª Testemunha</div>
+          <div class="sig-doc">Nome: ____________________________________</div>
+          <div class="sig-doc">CPF: _____________________________________</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div><strong>VALTEIR IMÓVEIS</strong> · Assessoria Imobiliária · CRECI/SP 214072-F · CNPJ 50.185.716/0001-89</div>
+    <div>Av. Dr. Alberto Andaló, 3942 – Vila Redentora – São José do Rio Preto/SP</div>
+  </div>
+</div>
+
+</body>
+</html>
+

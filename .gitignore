@@ -3,3 +3,6 @@ chrome-data/
 *.mp4
 *.mp3
 *.REC
+~$*
+*.tmp
+sync_git.log

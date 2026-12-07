@@ -631,6 +631,29 @@ AMPLO ESPAÇO GOURMET COM PISCINA</textarea>
                 </div>
             </div>
 
+            <!-- SEÇÃO: LEGENDA PARA REDES SOCIAIS / WORD -->
+            <div class="section-card">
+                <div class="section-title">✍️ Legenda para Word/Redes Sociais</div>
+                
+                <div class="input-group">
+                    <label>🎭 Tom da Legenda:</label>
+                    <select id="caption-tone" onchange="updateGeneratedCaption()">
+                        <option value="luxury" selected>Sofisticado & Emocional</option>
+                        <option value="investment">Foco em Investimento</option>
+                        <option value="direct">Direto & Informativo</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Legenda Gerada (Editável):</label>
+                    <textarea id="caption-output" style="min-height: 180px; font-size: 0.85rem; line-height: 1.5; background-color: var(--offblack); border: 1px solid var(--border-color); color: var(--text-main); width: 100%; border-radius: var(--radius-sm); padding: 8px 10px; resize: vertical;"></textarea>
+                </div>
+
+                <button class="btn-download" style="background: linear-gradient(135deg, #27ae60, #16a085); height: 45px; padding: 0 10px; font-size: 0.85rem; margin-bottom: 10px;" onclick="copyCaption()">
+                    <span id="copy-btn-text">📋 Copiar Legenda</span>
+                </button>
+            </div>
+
             <!-- BOTÃO DE EXPORTAÇÃO -->
             <button class="btn-download" onclick="downloadPost()">
                 <span>⬇️ Baixar Imagem 9:16</span>
@@ -689,7 +712,7 @@ AMPLO ESPAÇO GOURMET COM PISCINA</textarea>
     <script>
         // Carrega valores salvos no localStorage para agilizar a criação
         window.addEventListener('load', () => {
-            const savedFields = ['loc-input', 'main-text-input', 'price-input', 'subtext-input', 'phone-input', 'broker-name-input', 'theme-selector'];
+            const savedFields = ['loc-input', 'main-text-input', 'price-input', 'subtext-input', 'phone-input', 'broker-name-input', 'theme-selector', 'caption-tone'];
             
             savedFields.forEach(fieldId => {
                 const savedValue = localStorage.getItem(fieldId);
@@ -709,6 +732,9 @@ AMPLO ESPAÇO GOURMET COM PISCINA</textarea>
             updateText('phone-input', 'broker-phone');
             updateText('broker-name-input', 'broker-name');
             changeTheme(document.getElementById('theme-selector').value);
+            
+            // Inicializa a legenda gerada
+            updateGeneratedCaption();
         });
 
         // Função de upload de imagem local
@@ -726,15 +752,23 @@ AMPLO ESPAÇO GOURMET COM PISCINA</textarea>
         // Atualização de textos em tempo real
         function updateText(inputId, elementId) {
             const value = document.getElementById(inputId).value;
-            document.getElementById(elementId).innerText = value;
+            const targetElement = document.getElementById(elementId);
+            if (targetElement) {
+                targetElement.innerText = value;
+            }
             localStorage.setItem(inputId, value); // Auto-salvamento
+            updateGeneratedCaption();
         }
 
         // Atualização especial de HTML para quebras de linha (<br>)
         function updateHtml(inputId, elementId) {
             const value = document.getElementById(inputId).value;
-            document.getElementById(elementId).innerHTML = value.replace(/\n/g, "<br>");
+            const targetElement = document.getElementById(elementId);
+            if (targetElement) {
+                targetElement.innerHTML = value.replace(/\n/g, "<br>");
+            }
             localStorage.setItem(inputId, value); // Auto-salvamento
+            updateGeneratedCaption();
         }
 
         // Ajuste fino da posição vertical da imagem
@@ -752,6 +786,69 @@ AMPLO ESPAÇO GOURMET COM PISCINA</textarea>
             const banner = document.getElementById('info-banner');
             banner.className = 'info-banner ' + themeClass;
             localStorage.setItem('theme-selector', themeClass);
+        }
+
+        // Geração dinâmica de legenda para Word/Redes Sociais
+        function updateGeneratedCaption() {
+            const toneSelector = document.getElementById('caption-tone');
+            if (!toneSelector) return;
+            
+            const tone = toneSelector.value;
+            const location = document.getElementById('loc-input').value;
+            const mainText = document.getElementById('main-text-input').value;
+            const price = document.getElementById('price-input').value;
+            const subtext = document.getElementById('subtext-input').value;
+            const brokerName = document.getElementById('broker-name-input').value;
+            const phone = document.getElementById('phone-input').value;
+
+            // Salva a seleção de tom no localStorage
+            localStorage.setItem('caption-tone', tone);
+
+            // Formata o texto principal com marcadores
+            const formattedLines = mainText.split('\n')
+                .map(line => line.trim())
+                .filter(line => line.length > 0)
+                .map(line => {
+                    if (line.startsWith('✨') || line.startsWith('•') || line.startsWith('-') || line.startsWith('👉')) {
+                        return line;
+                    }
+                    return `• ${line}`;
+                })
+                .join('\n');
+
+            let caption = '';
+
+            if (tone === 'luxury') {
+                caption = `🏛️ EXCLUSIVIDADE & ALTO PADRÃO 🏛️\n\nO verdadeiro luxo se define pela harmonia entre sofisticação, conforto absoluto e uma localização extraordinária. Apresentamos esta magnífica propriedade disponível em um dos condomínios mais exclusivos de São José do Rio Preto.\n\n📍 Localização:\n👉 ${location}\n\n✨ Detalhes da Residência:\n${formattedLines}\n\n💰 Valor de Venda:\n👉 ${price}\n${subtext ? `⚠️ Observação: ${subtext}\n` : ''}\nEsta é a oportunidade ideal para proporcionar o melhor para a sua família e construir o seu legado em um refúgio de pura distinção.\n\n📲 Para receber uma apresentação detalhada e agendar sua visita exclusiva:\n👉 ${brokerName}\n📞 Contato: ${phone}\n\n#ImoveisDeLuxo #AltoPadrao #SaoJoseDoRioPreto #SJRP #ValteirImoveis #CondominioDeLuxo #InvestimentoImobiliario`;
+            } else if (tone === 'investment') {
+                caption = `📈 OPORTUNIDADE DE INVESTIMENTO PATRIMONIAL 📈\n\nO mercado de alto padrão em São José do Rio Preto continua a se consolidar como um porto seguro e altamente rentável para investidores exigentes. Apresentamos este excelente ativo imobiliário com grande potencial de valorização e liquidez.\n\n📍 Condomínio:\n👉 ${location}\n\n📊 Atributos e Diferenciais do Ativo:\n${formattedLines}\n\n💰 Condições Financeiras:\n👉 Valor: ${price}\n${subtext ? `⚠️ Nota: ${subtext}\n` : ''}\nUma aquisição estratégica ideal para quem busca diversificação inteligente de portfólio em uma das regiões que mais cresce no interior paulista.\n\n💼 Entre em contato para análise técnica de viabilidade e agendamento de visita privativa:\n👉 ${brokerName}\n📞 Contato Direto: ${phone}\n\n#MercadoImobiliario #InvestimentoImobiliario #PortfolioDeLuxo #SJRP #ZonaSulSJRP #ImovelDeAltoPadrao #ConstrucaoCivil #ValteirImoveis`;
+            } else { // tone === 'direct'
+                caption = `📍 ${location} | Residência de Alto Padrão à Venda\n\nConfira as principais características desta oportunidade única:\n\n${formattedLines}\n\n💵 Valor:\n👉 ${price}\n${subtext ? `⚠️ Observação: ${subtext}\n` : ''}\nAgende seu horário para uma visita presencial!\n\n👤 Contato:\n👉 ${brokerName}\n📱 WhatsApp: ${phone}\n\n#Imovel #Venda #CorretorDeImoveis #AltoPadrao #SJRP #ProntoParaMorar #ValteirImoveis`;
+            }
+
+            document.getElementById('caption-output').value = caption;
+        }
+
+        // Copia a legenda para a área de transferência com feedback visual
+        function copyCaption() {
+            const captionOutput = document.getElementById('caption-output');
+            const btnText = document.getElementById('copy-btn-text');
+            if (!captionOutput || !btnText) return;
+            
+            const captionText = captionOutput.value;
+            
+            navigator.clipboard.writeText(captionText).then(() => {
+                const originalText = btnText.innerText;
+                btnText.innerText = "✔️ Copiado para o Word!";
+                setTimeout(() => {
+                    btnText.innerText = originalText;
+                }, 2000);
+            }).catch(err => {
+                console.error('Erro ao copiar texto: ', err);
+                // Fallback para seleção manual caso o clipboard falhe
+                captionOutput.select();
+                alert('Não foi possível copiar automaticamente. O texto foi selecionado, use Ctrl+C para copiar.');
+            });
         }
 
         // Exportação do post em alta resolução (3x scale)

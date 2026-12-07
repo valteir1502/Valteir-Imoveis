@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contrato de Compra e Venda — Terreno Buona Vita (Lote 12, Qd 01) — Valteir Imóveis</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E5C973;
+  --bronze: #7A5C2E;
+  --offblack: #1A1A1A;
+  --muted: #666666;
+  --border: #DCDCDC;
+  --bg: #F5F5F3;
+  --white: #FFFFFF;
+  --gold-tint: rgba(201, 168, 76, 0.08);
+  --font-d: 'Playfair Display', Georgia, serif;
+  --font-b: 'Lato', Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; }
+body {
+  background: var(--bg);
+  font-family: var(--font-b);
+  color: var(--offblack);
+  line-height: 1.65;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.toolbar {
+  width: 100%;
+  max-width: 860px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  background: var(--offblack);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 6px;
+  border-left: 4px solid var(--gold);
+}
+.toolbar-title {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: #E0E0E0;
+}
+.toolbar-btn {
+  background: var(--gold);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  font-family: var(--font-b);
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.toolbar-btn:hover { background: var(--bronze); }
+
+.page {
+  width: 100%;
+  max-width: 860px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 8px 36px rgba(0, 0, 0, 0.08);
+}
+.page::before {
+  content: '';
+  display: block;
+  height: 6px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--bronze));
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 56px 26px;
+  border-bottom: 2px solid var(--gold);
+  background: #FCFCFA;
+}
+.logo img {
+  max-width: 185px;
+  height: auto;
+  display: block;
+}
+.company-info {
+  text-align: right;
+}
+.company-name {
+  font-family: var(--font-d);
+  font-weight: 700;
+  color: var(--bronze);
+  font-size: 1.05rem;
+  display: block;
+  margin-bottom: 4px;
+}
+.company-detail {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.company-detail strong { color: var(--offblack); }
+
+.contract-body {
+  padding: 44px 56px 52px;
+}
+.contract-title {
+  text-align: center;
+  font-family: var(--font-d);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--offblack);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 14px;
+  line-height: 1.35;
+}
+.contract-value-badge {
+  text-align: center;
+  background: var(--gold-tint);
+  border: 1px solid var(--gold);
+  color: var(--bronze);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 10px 18px;
+  border-radius: 4px;
+  margin: 0 auto 28px;
+  letter-spacing: 0.04em;
+}
+.preamble, .paragraph {
+  text-align: justify;
+  font-size: 0.96rem;
+  line-height: 1.75;
+  margin-bottom: 16px;
+  color: var(--offblack);
+}
+.party-box {
+  background: #FAF9F5;
+  border: 1px solid #E6DFC8;
+  border-left: 4px solid var(--gold);
+  padding: 18px 22px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+.party-label {
+  font-family: var(--font-d);
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+.party-text {
+  text-align: justify;
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+.clause-title {
+  font-family: var(--font-d);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #EAE6DA;
+}
+.object-highlight {
+  background: #F9F9F8;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--bronze);
+  padding: 16px 20px;
+  margin: 14px 0 18px;
+  text-align: justify;
+  font-size: 0.94rem;
+  line-height: 1.72;
+}
+.payment-list {
+  margin: 12px 0 18px 20px;
+}
+.payment-list li {
+  text-align: justify;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-bottom: 12px;
+}
+.doc-list {
+  margin: 10px 0 16px 20px;
+}
+.doc-list li {
+  text-align: justify;
+  font-size: 0.93rem;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+.city-date-closing {
+  text-align: right;
+  font-weight: 700;
+  font-size: 0.98rem;
+  margin: 32px 0 36px;
+  color: var(--offblack);
+}
+.signatures-section {
+  margin-top: 20px;
+  page-break-inside: avoid;
+}
+.sig-group-title {
+  font-family: var(--font-d);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 26px 0 18px;
+  text-align: center;
+}
+.sig-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 16px;
+}
+.sig-grid-single {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+.sig-box {
+  text-align: center;
+  padding-top: 28px;
+}
+.sig-line {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto 8px;
+  border-bottom: 1px solid var(--offblack);
+}
+.sig-name {
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  color: var(--offblack);
+}
+.sig-doc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.sig-role {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bronze);
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 56px;
+  border-top: 1px solid var(--border);
+  background: #F4F2EC;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+.footer strong { color: var(--bronze); }
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm 14mm 14mm;
+  }
+  body {
+    background: var(--white);
+    padding: 0;
+  }
+  .toolbar { display: none !important; }
+  .page {
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+    max-width: 100%;
+  }
+  .header { padding: 12px 0 16px; }
+  .contract-body { padding: 22px 0 24px; }
+  .footer { padding: 14px 0; }
+  .page::before, .contract-value-badge, .party-box, .object-highlight, .footer {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="toolbar-title">📄 <strong>Valteir Imóveis</strong> — Contrato Timbrado Pronto para Impressão / PDF</div>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button>
+</div>
+
+<div class="page">
+  <div class="header">
+    <div class="logo">
+      <img src="file:///c:/Users/User/Desktop/Negocios%20Imobili%C3%A1rios/Valteir%20PROJETOS/Desing%20System/Logotipo%20Valteir%20Oliveira%202.jpg" alt="Valteir Imóveis">
+    </div>
+    <div class="company-info">
+      <span class="company-name">Valteir Imóveis — Assessoria Imobiliária</span>
+      <div class="company-detail">
+        <strong>Valteir de Oliveira · CRECI/SP 214072-F</strong><br>
+        CNPJ: 50.185.716/0001-89 · Banco C6 S.A. (PIX CNPJ)<br>
+        Av. Dr. Alberto Andaló, 3942 – Vila Redentora – São José do Rio Preto/SP<br>
+        Tel/WhatsApp: (17) 99172-6078 · www.valteir.com.br
+      </div>
+    </div>
+  </div>
+
+  <div class="contract-body">
+    <h1 class="contract-title">Instrumento Particular de Compromisso de Compra e Venda de Imóvel Urbano</h1>
+    <div class="contract-value-badge">
+      VALOR TOTAL DA TRANSAÇÃO: R$ 420.000,00 (Quatrocentos e Vinte Mil Reais)
+    </div>
+
+    <p class="preamble">
+      Neste Instrumento Particular, celebrado em caráter irrevogável e irretratável, passível de <strong>Adjudicação Compulsória</strong> nos termos do art. 22 (com redação dada pela Lei nº 649/1949 e Lei nº 14.382/2022) do Decreto-Lei nº 58, de 10 de Dezembro de 1937 e arts. 1.417 e 1.418 do Código Civil Brasileiro, independente de prévio registro imobiliário, lavrado na presença das 02 (duas) testemunhas instrumentárias ao final qualificadas e assinadas, tendo como foro eleito o da Comarca de <strong>São José do Rio Preto - SP</strong>, com renúncia expressa de qualquer outro, comparecem as partes a seguir qualificadas:
+    </p>
+
+    <div class="party-box">
+      <div class="party-label">A – Promitentes Vendedores:</div>
+      <div class="party-text">
+        <strong>IVALDO SOARES FALEIRO</strong>, brasileiro, empresário, nascido em 01/01/1971, portador da Cédula de Identidade RG nº <strong>21.147.841-6 SSP/SP</strong> (CNH nº 03177429605) e inscrito no CPF/MF sob o nº <strong>114.899.058-55</strong>, e sua esposa <strong>ISABELA REGINA CUBO FALEIRO</strong>, brasileira, professora, nascida em 26/02/1975, portadora da Cédula de Identidade RG nº <strong>27.329.590-1 SSP/SP</strong> (CNH nº 02251904768) e inscrita no CPF/MF sob o nº <strong>298.209.758-32</strong>, casados entre si em 18/04/1992 sob o regime da <strong>Comunhão Universal de Bens</strong> na vigência da Lei nº 6.515/77 (conforme Escritura Pública de Convenção com Pacto Antenupcial lavrada em 13/03/1992 no Tabelionato de Notas de Pontes Gestal/SP, Livro nº 02, fls. 14 e vº, devidamente registrada sob o nº R.4.339 no Registro Auxiliar nº 3 do Cartório de Registro de Imóveis da Comarca de Cardoso/SP; assento de casamento sob matrícula nº 117739 01 55 1992 2 00004 096 0000359-21 do Ofício de Registro Civil das Pessoas Naturais de Pontes Gestal/SP), ambos residentes e domiciliados à <strong>Rua Marco Antônio Rocha, nº 522, Quadra 02, Lote 02, Residencial Gaivota II, CEP 15063-057, na cidade de São José do Rio Preto - SP</strong>.
+      </div>
+    </div>
+
+    <div class="party-box">
+      <div class="party-label">B – Promissários Compradores:</div>
+      <div class="party-text">
+        <strong>RAFAEL ULBANEJO</strong>, brasileiro, nascido em 16/07/1985, portador da Cédula de Identidade RG nº <strong>29.635.347 SSP/SP</strong> (CNH nº 03345027261) e inscrito no CPF/MF sob o nº <strong>319.933.558-63</strong>, e sua esposa <strong>MANUELA DE SOUZA RODRIGUES</strong>, brasileira, nascida em 22/09/1982, portadora da Cédula de Identidade RG nº <strong>33.550.558 SSP/SP</strong> (CNH nº 01985185729) e inscrita no CPF/MF sob o nº <strong>313.574.728-03</strong>, casados entre si em 21/09/2019 sob o regime da <strong>Comunhão Parcial de Bens</strong> na vigência da Lei nº 6.515/77 (conforme Certidão de Casamento sob matrícula nº 116467 01 55 2019 2 00341 105 0101311 98, Livro B nº 341, fls. 105, termo nº 101311 do Oficial do Registro Civil do 1º Subdistrito de Santo André - SP), ambos residentes e domiciliados à <strong>Rua Rosa de Siqueira, nº 200, Apartamento 11, Bairro Campestre, CEP 09080-020, na cidade de Santo André - SP</strong>.
+      </div>
+    </div>
+
+    <p class="paragraph">
+      DECLARAM as partes contratantes, sob a fé de seus graus e sob as penas da Lei, a sua livre, consciente e espontânea vontade de compromissar a compra e venda do imóvel a seguir descrito, e, assim, na melhor forma de direito, <strong>COMPROMISSADOS FICAM</strong>, obrigando-se por si, seus herdeiros, legatários e sucessores a qualquer título, a cumprirem fiel e pontualmente todas as cláusulas e condições a seguir pactuadas:
+    </p>
+
+    <h2 class="clause-title">Cláusula Primeira – Do Objeto da Venda</h2>
+    <p class="paragraph">
+      Os <strong>PROMITENTES VENDEDORES</strong> declaram, sob as penas da lei civil e penal, que são senhores e legítimos proprietários e possuidores, a justo título, de modo livre e desembaraçado de quaisquer ônus reais, judiciais, extrajudiciais, hipotecas, penhoras, dívidas ou tributos em atraso de qualquer natureza, do imóvel assim descrito e caracterizado:
+    </p>
+    <div class="object-highlight">
+      <strong>UM TERRENO URBANO</strong>, constituído pelo <strong>LOTE 12, da QUADRA 01</strong>, do loteamento denominado <strong>"PARQUE RESIDENCIAL BUONA VITA"</strong>, situado na <strong>Rua José Carlos Thoma</strong> (antiga Rua Projetada 4), bairro desta cidade de <strong>São José do Rio Preto - SP</strong>, onde mede <strong>33,00 metros em curva + 14,53 metros em curva</strong> de frente para a Rua Projetada 4 (atual Rua José Carlos Thoma), na confluência da Rua Projetada 4 com a Rua Projetada 3; nos fundos mede <strong>23,73 metros</strong>, confrontando com a Rua Projetada 3; e do lado direito mede <strong>30,77 metros</strong>, confrontando com o Lote 11, encerrando a área total de <strong>584,19 m² (quinhentos e oitenta e quatro metros e dezenove decímetros quadrados)</strong>.<br>
+      <strong>CADASTRO MUNICIPAL:</strong> Cadastrado na Prefeitura Municipal de São José do Rio Preto sob o <strong>nº 0428576000</strong> (com valor venal para o exercício de 2026 de R$ 215.805,63, conforme Certidão de Valor Venal nº 2207861/2026).<br>
+      <strong>REGISTRO IMOBILIÁRIO:</strong> Devidamente registrado sob a <strong>Matrícula nº 72.678</strong> perante o <strong>1º Oficial de Registro de Imóveis da Comarca de São José do Rio Preto - SP</strong>.
+    </div>
+
+    <h2 class="clause-title">Cláusula Segunda – Do Preço e da Forma de Pagamento</h2>
+    <p class="paragraph">
+      O preço total, líquido, certo e ajustado para a presente COMPRA E VENDA do imóvel descrito na Cláusula Primeira é de <strong>R$ 420.000,00 (quatrocentos e vinte mil reais)</strong>, que será pago pelos <strong>PROMISSÁRIOS COMPRADORES</strong> aos <strong>PROMITENTES VENDEDORES</strong> rigorosamente da seguinte forma:
+    </p>
+    <ol class="payment-list">
+      <li>
+        <strong>SINAL E PRINCÍPIO DE PAGAMENTO (PIX):</strong> A importância de <strong>R$ 10.000,00 (dez mil reais)</strong>, paga no ato da assinatura deste instrumento particular, a título de sinal e princípio de pagamento (arras confirmatórias), mediante transferência bancária eletrônica instantânea (<strong>PIX</strong>) diretamente para a conta bancária de titularidade dos <strong>PROMITENTES VENDEDORES</strong>, servindo o respectivo comprovante de transação bancária como recibo e quitação desta parcela;
+      </li>
+      <li>
+        <strong>SALDO REMANESCENTE (CARTA DE CONSÓRCIO BANCO BRADESCO):</strong> A importância de <strong>R$ 410.000,00 (quatrocentos e dez mil reais)</strong>, a ser paga através de recursos oriundos de <strong>Carta de Crédito de Consórcio Imobiliário administrada pelo Banco Bradesco S.A. (Bradesco Administradora de Consórcios Ltda.)</strong>, de titularidade dos <strong>PROMISSÁRIOS COMPRADORES</strong>, cujo valor será liberado e creditado diretamente pela instituição financeira na conta bancária indicada pelos <strong>PROMITENTES VENDEDORES</strong> após os trâmites de vistoria do lote, análise jurídica documental e efetivo registro do Instrumento Particular com Força de Escritura Pública (ou Escritura Pública de Compra e Venda com Alienação Fiduciária em Garantia) perante o 1º Oficial de Registro de Imóveis de São José do Rio Preto - SP, respeitados os prazos operacionais da Administradora do Consórcio.
+      </li>
+    </ol>
+    <p class="paragraph">
+      <strong>Parágrafo Primeiro:</strong> O presente contrato é celebrado em caráter definitivo, irrevogável e irretratável, nos termos da legislação vigente, salvo nas hipóteses de rescisão fundamentada previstas na Cláusula Oitava e no Parágrafo Único da Cláusula Terceira, ocasião em que as partes serão restituídas ao <em>status quo ante</em>.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Segundo (Cooperação perante o Consórcio Bradesco):</strong> Os <strong>PROMITENTES VENDEDORES</strong> comprometem-se a fornecer pontualmente toda a documentação pessoal e do terreno, bem como preencher e assinar os formulários e instrumentos exigidos pelo <strong>Banco Bradesco S.A.</strong> para a liberação do crédito.
+    </p>
+
+    <h2 class="clause-title">Cláusula Terceira – Das Certidões e Documentação</h2>
+    <p class="paragraph">
+      Os <strong>PROMITENTES VENDEDORES</strong> obrigam-se a apresentar e manter atualizados, conforme exigência da Administradora do Consórcio do Banco Bradesco S.A. e para a lavratura do instrumento definitivo, os seguintes documentos e certidões:
+    </p>
+    <ul class="doc-list">
+      <li><strong>DOCUMENTOS PESSOAIS:</strong> Cópias do RG/CNH e CPF; Certidão de Casamento atualizada acompanhada da Escritura Pública de Pacto Antenupcial registrada no Registro Auxiliar; Certidões dos Distribuidores de Protestos de Títulos (período de 05 anos); Certidões de Distribuições Cíveis, Família, Criminais e de Execuções Fiscais da Justiça Estadual (período de 10 anos); Certidões de Distribuições Cíveis, Criminais e Fiscais da Justiça Federal; Certidão Negativa de Débitos Trabalhistas (CNDT) da Justiça do Trabalho; e Certidão Conjunta Negativa de Débitos Relativos a Tributos Federais e à Dívida Ativa da União (Receita Federal / PGFN).</li>
+      <li><strong>DO IMÓVEL (TERRENO):</strong> Certidão de Inteiro Teor da Matrícula nº 72.678 atualizada com Certidão Negativa de Ônus Reais e Ações Reipersecutórias; Certidão Negativa de Débitos do IPTU (Cadastro nº 0428576000); Certidão de Valor Venal atualizada; e Declaração / Certidão Negativa de Débitos Condominiais e Associativos expedida pela administração do <strong>Parque Residencial Buona Vita</strong>.</li>
+    </ul>
+    <p class="paragraph">
+      <strong>Parágrafo Único:</strong> Se das certidões apresentadas constarem apontamentos positivos e, das respectivas certidões esclarecedoras (objeto e pé), constatarem-se ações, penhoras ou vícios jurídicos insanáveis que impeçam a aprovação da garantia pelo Consórcio do Banco Bradesco S.A. ou coloquem em risco a segurança jurídica do negócio, poderão os <strong>PROMISSÁRIOS COMPRADORES</strong> rescindir de pleno direito o presente instrumento, ficando os <strong>PROMITENTES VENDEDORES</strong> obrigados à devolução integral e imediata do sinal recebido (R$ 10.000,00), sem incidência de multa penal para qualquer das partes.
+    </p>
+
+    <h2 class="clause-title">Cláusula Quarta – Da Vistoria</h2>
+    <p class="paragraph">
+      Os <strong>PROMISSÁRIOS COMPRADORES</strong> declaram ter vistoriado previamente o <strong>Lote 12 da Quadra 01 do Parque Residencial Buona Vita</strong>, aceitando-o nas condições topográficas e físicas em que se encontra, ficando igualmente autorizado o livre acesso de engenheiro/avaliador credenciado pelo <strong>Banco Bradesco S.A.</strong> para a realização da vistoria técnica exigida pelo consórcio.
+    </p>
+
+    <h2 class="clause-title">Cláusula Quinta – Da Irretratabilidade e Adjudicação Compulsória</h2>
+    <p class="paragraph">
+      Este instrumento é celebrado em caráter irrevogável e irretratável, ensejando a <strong>Adjudicação Compulsória</strong> na hipótese de recusa injustificada dos <strong>PROMITENTES VENDEDORES</strong> em promoverem as diligências necessárias para a outorga da escritura definitiva ou assinatura do contrato de consórcio perante o Cartório de Registro de Imóveis competente, consoante os termos do art. 22 do Decreto-Lei nº 58/1937, da Lei nº 649/1949 e dos arts. 1.417 e 1.418 do Código Civil.
+    </p>
+
+    <h2 class="clause-title">Cláusula Sexta – Da Escrituração e Entrega da Posse</h2>
+    <p class="paragraph">
+      A lavratura da Escritura Pública Definitiva ou assinatura do Instrumento Particular com Força de Escritura Pública exigido pelo <strong>Banco Bradesco S.A.</strong> será efetivada e levada a registro na Matrícula nº 72.678 do 1º CRI de São José do Rio Preto - SP no prazo estipulado pela instituição financeira, sendo o valor de R$ 410.000,00 creditado diretamente aos <strong>PROMITENTES VENDEDORES</strong> após a averbação da garantia fiduciária.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Único:</strong> Os <strong>PROMISSÁRIOS COMPRADORES</strong> serão imitidos na posse definitiva do terreno mediante a quitação integral dos valores estabelecidos na Cláusula Segunda (liberação dos recursos da carta de consórcio Bradesco aos vendedores).
+    </p>
+
+    <h2 class="clause-title">Cláusula Sétima – Da Multa Penal</h2>
+    <p class="paragraph">
+      A parte que descumprir, desistir imotivadamente ou dificultar o cumprimento de qualquer dos termos deste instrumento pagará em favor da parte inocente a <strong>multa penal compensatória de 10% (dez por cento)</strong> sobre o valor total corrigido do negócio (R$ 420.000,00), atualizada pelo IPCA/IBGE, além de ficar obrigada ao pagamento de custas processuais e honorários advocatícios de 20% (vinte por cento) em caso de procedimento judicial, sem prejuízo da irretratabilidade convencionada.
+    </p>
+
+    <h2 class="clause-title">Cláusula Oitava – Da Rescisão Contratual</h2>
+    <p class="paragraph">
+      A rescisão contratual motivada somente poderá ser reivindicada caso uma das partes torne-se inadimplente ou deixe de cumprir obrigação estipulada neste instrumento. À parte prejudicada assistirá o direito de considerar rescindido de pleno direito este contrato, mediante notificação formal, sujeitando-se a parte infratora ao pagamento da multa prevista na Cláusula Sétima, além do ressarcimento de perdas e danos, despesas e comissões decorrentes.
+    </p>
+
+    <h2 class="clause-title">Cláusula Nona – Da Intermediação Imobiliária (Comissão de Corretagem)</h2>
+    <p class="paragraph">
+      As partes reconhecem expressamente como intermediadora exclusiva do presente negócio a empresa <strong>VALTEIR IMÓVEIS</strong>, através do corretor de imóveis <strong>VALTEIR DE OLIVEIRA – CRECI/SP 214072-F</strong> (CNPJ nº <strong>50.185.716/0001-89</strong>, Banco C6 S.A., Chave PIX CNPJ: <strong>50.185.716/0001-89</strong>), sendo os honorários profissionais de corretagem suportados pelos <strong>PROMITENTES VENDEDORES</strong> conforme ajuste específico celebrado com o profissional intermediador, pela efetiva aproximação das partes e conclusão do negócio jurídico.
+    </p>
+
+    <h2 class="clause-title">Cláusula Décima – Dos Impostos, Taxas Condominiais e Encargos</h2>
+    <p class="paragraph">
+      Todos os impostos municipais (<strong>IPTU</strong>), taxas condominiais ordinárias e extraordinárias do <strong>Parque Residencial Buona Vita</strong> e demais encargos incidentes sobre o terreno serão de inteira responsabilidade dos <strong>PROMITENTES VENDEDORES</strong> até a data da efetiva entrega da posse aos compradores, passando, a partir de então, à exclusiva responsabilidade dos <strong>PROMISSÁRIOS COMPRADORES</strong>.
+    </p>
+    <p class="paragraph">
+      <strong>Parágrafo Único:</strong> Quaisquer despesas com a lavratura da escritura ou emissão do instrumento pelo consórcio, emolumentos de registro no Cartório de Registro de Imóveis competente e tributos incidentes sobre a transferência da propriedade, notadamente o Imposto sobre a Transmissão de Bens Imóveis (<strong>ITBI</strong>), serão suportados exclusivamente pelos <strong>PROMISSÁRIOS COMPRADORES</strong>, que deverão também, no prazo máximo de até 30 (trinta) dias após a posse, providenciar a transferência de titularidade junto à Prefeitura Municipal de São José do Rio Preto e ao Condomínio Parque Residencial Buona Vita.
+    </p>
+
+    <h2 class="clause-title">Cláusula Décima Primeira – Da Sucessão e Evicção</h2>
+    <p class="paragraph">
+      O presente instrumento obriga não só as partes contratantes, como também seus herdeiros e sucessores a qualquer título, os quais se obrigam a fielmente cumpri-lo e respeitá-lo. Os <strong>PROMITENTES VENDEDORES</strong> comprometem-se a entregar o terreno livre e desembaraçado de quaisquer ônus reais, legais ou convencionais, respondendo pela evicção de direito nos termos dos arts. 447 a 457 do Código Civil.
+    </p>
+
+    <h2 class="clause-title">Cláusula Décima Segunda – Das Disposições Finais e Foro</h2>
+    <p class="paragraph">
+      Este instrumento é lavrado em 03 (três) vias de igual teor e forma, que foram integralmente lidas e aprovadas pelos contratantes, que declaram para os fins do art. 157 do Código Civil não serem pessoas inexperientes e estarem plenamente esclarecidos quanto a todas as condições pactuadas. Fica eleito o Foro da Comarca de <strong>São José do Rio Preto - SP</strong> para dirimir quaisquer questões oriundas deste instrumento.
+    </p>
+
+    <div class="city-date-closing">
+      São José do Rio Preto - SP, 06 de Novembro de 2026.
+    </div>
+
+    <div class="signatures-section">
+      <div class="sig-group-title">Promitentes Vendedores</div>
+      <div class="sig-grid">
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">Ivaldo Soares Faleiro</div>
+          <div class="sig-doc">RG: 21.147.841-6 SSP/SP · CPF: 114.899.058-55</div>
+          <div class="sig-role">Promitente Vendedor</div>
+        </div>
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">Isabela Regina Cubo Faleiro</div>
+          <div class="sig-doc">RG: 27.329.590-1 SSP/SP · CPF: 298.209.758-32</div>
+          <div class="sig-role">Promitente Vendedora</div>
+        </div>
+      </div>
+
+      <div class="sig-group-title">Promissários Compradores</div>
+      <div class="sig-grid">
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">Rafael Ulbanejo</div>
+          <div class="sig-doc">RG: 29.635.347 SSP/SP · CPF: 319.933.558-63</div>
+          <div class="sig-role">Promissário Comprador</div>
+        </div>
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">Manuela de Souza Rodrigues</div>
+          <div class="sig-doc">RG: 33.550.558 SSP/SP · CPF: 313.574.728-03</div>
+          <div class="sig-role">Promissária Compradora</div>
+        </div>
+      </div>
+
+      <div class="sig-group-title">Intermediação Imobiliária</div>
+      <div class="sig-grid-single">
+        <div class="sig-box" style="width: 340px;">
+          <div class="sig-line"></div>
+          <div class="sig-name">Valteir de Oliveira</div>
+          <div class="sig-doc">Valteir Imóveis · CNPJ: 50.185.716/0001-89</div>
+          <div class="sig-role">Corretor de Imóveis · CRECI/SP 214072-F</div>
+        </div>
+      </div>
+
+      <div class="sig-group-title">Testemunhas Instrumentárias</div>
+      <div class="sig-grid">
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">1ª Testemunha</div>
+          <div class="sig-doc">Nome: ____________________________________</div>
+          <div class="sig-doc">CPF: _____________________________________</div>
+        </div>
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-name">2ª Testemunha</div>
+          <div class="sig-doc">Nome: ____________________________________</div>
+          <div class="sig-doc">CPF: _____________________________________</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div><strong>VALTEIR IMÓVEIS</strong> · Assessoria Imobiliária de Alto Padrão · CRECI/SP 214072-F · CNPJ 50.185.716/0001-89</div>
+    <div>Av. Dr. Alberto Andaló, 3942 – Vila Redentora – São José do Rio Preto/SP</div>
+  </div>
+</div>
+
+</body>
+</html>
+
