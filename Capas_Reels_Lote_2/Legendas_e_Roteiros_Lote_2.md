@@ -1,4 +1,4 @@
-# 🎬 Legendas & Ganchos Prontos — Lote 2 (Capas 06 a 10)
+Bodm ia # 🎬 Legendas & Ganchos Prontos — Lote 2 (Capas 06 a 10)
 
 Acompanham as 5 capas em 9:16 salvas em `Capas_Reels_Lote_2/`.
 
